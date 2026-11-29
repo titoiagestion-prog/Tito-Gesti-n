@@ -3,87 +3,152 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inicio - Mi Aplicación</title>
+<title>Inicio | Mi Aplicación</title>
+
 <style>
 body{
     font-family: Arial, sans-serif;
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 40px 20px;
-    line-height: 1.6;
-    color: #333;
+    line-height: 1.7;
+    color:#333;
 }
 header{
     text-align:center;
-    margin-bottom:40px;
+    padding:40px 0;
 }
-h1{
+h1,h2{
     color:#1a73e8;
 }
 section{
-    margin-bottom:40px;
+    margin:40px 0;
 }
 .card{
     background:#f8f9fa;
-    padding:20px;
-    border-radius:10px;
+    border-radius:12px;
+    padding:24px;
 }
 footer{
-    border-top:1px solid #ddd;
+    margin-top:60px;
     padding-top:20px;
-    margin-top:40px;
+    border-top:1px solid #ddd;
 }
 a{
     color:#1a73e8;
+    text-decoration:none;
+}
+a:hover{
+    text-decoration:underline;
+}
+ul li{
+    margin-bottom:10px;
 }
 </style>
 </head>
+
 <body>
 
 <header>
     <h1>Mi Aplicación</h1>
-    <p>Herramienta diseñada para mejorar la gestión y automatización de procesos mediante la integración con servicios de Google.</p>
+    <p>
+        Plataforma de gestión y automatización que integra servicios de Google
+        para ayudar a los usuarios a organizar información, gestionar documentos,
+        coordinar eventos y optimizar procesos de trabajo.
+    </p>
 </header>
 
 <section>
-    <h2>¿Qué hace esta aplicación?</h2>
+    <h2>¿Qué hace la aplicación?</h2>
+
     <div class="card">
         <p>
-            Mi Aplicación permite a los usuarios conectar su cuenta de Google para acceder a las funcionalidades necesarias del servicio.
-            Las funciones disponibles dependen de los permisos autorizados por cada usuario.
+            Mi Aplicación permite conectar una cuenta de Google para acceder a
+            herramientas que facilitan la administración de información,
+            documentos y eventos. La plataforma utiliza las APIs de Google
+            exclusivamente para brindar las funcionalidades solicitadas por el usuario.
         </p>
     </div>
 </section>
 
 <section>
-    <h2>Uso de datos</h2>
+    <h2>Servicios de Google utilizados</h2>
+
+    <div class="card">
+        <ul>
+            <li>
+                <strong>Google Drive:</strong> acceso a archivos y documentos
+                seleccionados por el usuario para su consulta y gestión dentro de la aplicación.
+            </li>
+
+            <li>
+                <strong>Google Sheets:</strong> lectura y procesamiento de hojas
+                de cálculo utilizadas por el usuario en sus flujos de trabajo.
+            </li>
+
+            <li>
+                <strong>Google Calendar:</strong> visualización y administración
+                de eventos y calendarios autorizados por el usuario.
+            </li>
+
+            <li>
+                <strong>Gmail:</strong> acceso únicamente a la información necesaria
+                para las funciones de correo expresamente autorizadas por el usuario.
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Uso de los datos</h2>
+
     <div class="card">
         <p>
-            La aplicación solicita acceso únicamente a los datos necesarios para proporcionar sus funcionalidades.
-            Los datos obtenidos se utilizan exclusivamente para el funcionamiento del servicio y no se venden ni se comparten con terceros sin consentimiento.
+            Los datos obtenidos mediante los servicios de Google son utilizados
+            exclusivamente para proporcionar las funcionalidades solicitadas por el usuario.
+            La aplicación no vende, alquila ni comparte información personal con terceros.
+        </p>
+
+        <p>
+            El acceso a los datos se limita a los permisos que el usuario concede
+            durante el proceso de autorización mediante Google OAuth.
         </p>
     </div>
 </section>
 
 <section>
-    <h2>Transparencia y privacidad</h2>
+    <h2>Privacidad y seguridad</h2>
+
     <div class="card">
         <p>
-            Estamos comprometidos con la protección de la información de nuestros usuarios. Todos los accesos y permisos solicitados se utilizan únicamente para las funciones autorizadas por el usuario.
+            La privacidad de nuestros usuarios es una prioridad. Implementamos
+            medidas razonables de seguridad para proteger la información procesada
+            por la aplicación y limitar el acceso únicamente a los fines para los
+            cuales fue autorizado.
         </p>
     </div>
 </section>
 
 <section>
     <h2>Información legal</h2>
-    <ul>
-        <li><a href="privacy-policy.html">Política de Privacidad</a></li>
-        <li><a href="terms-of-service.html">Condiciones del Servicio</a></li>
-    </ul>
+
+    <div class="card">
+        <ul>
+            <li>
+                <a href="privacy-policy.html">Política de Privacidad</a>
+            </li>
+
+            <li>
+                <a href="terms-of-service.html">Condiciones del Servicio</a>
+            </li>
+        </ul>
+    </div>
 </section>
 
 <footer>
-    <p>&copy; 2026 Mi Aplicación. Todos los derechos reservados.</p>
+    <p>
+        © 2026 Mi Aplicación. Todos los derechos reservados.
+    </p>
 </footer>
 
 </body>
